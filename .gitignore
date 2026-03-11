@@ -1,0 +1,7 @@
+build/
+install/
+log/
+ai_env/
+*.pyc
+__pycache__/
+.vscode/
