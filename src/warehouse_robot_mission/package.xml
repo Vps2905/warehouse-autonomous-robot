@@ -3,7 +3,7 @@
   <name>warehouse_robot_mission</name>
   <version>0.0.1</version>
   <description>Warehouse patrol and delivery mission package</description>
-  <maintainer email="you@example.com">Vijay</maintainer>
+  <maintainer email="psvijay618@gmail.com">Vijay P S</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
@@ -19,3 +19,4 @@
     <build_type>ament_python</build_type>
   </export>
 </package>
+

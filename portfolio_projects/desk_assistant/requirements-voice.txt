@@ -1,0 +1,4 @@
+openai-whisper
+kokoro
+soundfile
+numpy>=1.26,<3

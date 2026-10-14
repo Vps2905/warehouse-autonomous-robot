@@ -1,0 +1,37 @@
+{
+  "total_frames": 120,
+  "selected_frames": 4,
+  "annotation_reduction_pct": 96.7,
+  "injected_event_types": [
+    "low_light_localization",
+    "motion_blur",
+    "near_collision",
+    "track_occlusion"
+  ],
+  "recovered_event_types": [
+    "low_light_localization",
+    "motion_blur",
+    "near_collision",
+    "track_occlusion"
+  ],
+  "event_recall_pct": 100.0,
+  "selected_frame_precision_pct": 100.0,
+  "selected_class_coverage": [
+    "forklift",
+    "pallet",
+    "person"
+  ],
+  "selection_by_event": {
+    "near_collision": 1,
+    "track_occlusion": 1,
+    "motion_blur": 1,
+    "low_light_localization": 1
+  },
+  "baselines": {
+    "sample_size": 4,
+    "uniform_event_recall_pct": 25.0,
+    "random_mean_event_recall_pct": 25.1,
+    "random_trials": 1000,
+    "random_seed": 2026
+  }
+}

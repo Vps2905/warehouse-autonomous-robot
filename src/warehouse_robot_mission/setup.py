@@ -16,7 +16,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Vijay',
-    maintainer_email='you@example.com',
+    maintainer_email='psvijay618@gmail.com',
     description='Warehouse patrol and delivery mission package',
     license='MIT',
     tests_require=['pytest'],
@@ -28,3 +28,4 @@ setup(
         ],
     },
 )
+

@@ -1,0 +1,92 @@
+[
+  {
+    "camera_id": "synthetic-camera",
+    "track_id": 1,
+    "timestamp_s": 0,
+    "x": 60,
+    "y": 40,
+    "confidence": 0.95,
+    "label": "car"
+  },
+  {
+    "camera_id": "synthetic-camera",
+    "track_id": 1,
+    "timestamp_s": 1,
+    "x": 60,
+    "y": 90,
+    "confidence": 0.95,
+    "label": "car"
+  },
+  {
+    "camera_id": "synthetic-camera",
+    "track_id": 1,
+    "timestamp_s": 2,
+    "x": 60,
+    "y": 140,
+    "confidence": 0.95,
+    "label": "car"
+  },
+  {
+    "camera_id": "synthetic-camera",
+    "track_id": 1,
+    "timestamp_s": 3,
+    "x": 60,
+    "y": 150,
+    "confidence": 0.95,
+    "label": "car"
+  },
+  {
+    "camera_id": "synthetic-camera",
+    "track_id": 2,
+    "timestamp_s": 0,
+    "x": 90,
+    "y": 160,
+    "confidence": 0.9,
+    "label": "car"
+  },
+  {
+    "camera_id": "synthetic-camera",
+    "track_id": 2,
+    "timestamp_s": 1,
+    "x": 90,
+    "y": 120,
+    "confidence": 0.9,
+    "label": "car"
+  },
+  {
+    "camera_id": "synthetic-camera",
+    "track_id": 2,
+    "timestamp_s": 2,
+    "x": 90,
+    "y": 60,
+    "confidence": 0.9,
+    "label": "car"
+  },
+  {
+    "camera_id": "synthetic-camera",
+    "track_id": 2,
+    "timestamp_s": 3,
+    "x": 90,
+    "y": 40,
+    "confidence": 0.9,
+    "label": "car"
+  },
+  {
+    "camera_id": "synthetic-camera",
+    "track_id": 3,
+    "timestamp_s": 0,
+    "x": 120,
+    "y": 10,
+    "confidence": 0.2,
+    "label": "car"
+  },
+  {
+    "camera_id": "synthetic-camera",
+    "track_id": 3,
+    "timestamp_s": 1,
+    "x": 120,
+    "y": 160,
+    "confidence": 0.95,
+    "label": "car"
+  }
+]

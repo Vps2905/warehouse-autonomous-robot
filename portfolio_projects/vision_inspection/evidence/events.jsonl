@@ -1,0 +1,41 @@
+{"event": "state_transition", "frame_id": 0, "new_state": "RUNNING", "old_state": "STARTING", "reason": "FIRST_HEALTHY_FRAME"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 0, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.735, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 1, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.205, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 2, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.205, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 3, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.145, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 4, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.145, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 5, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.133, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 6, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.138, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 7, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.137, "state": "RUNNING"}
+{"event": "state_transition", "frame_id": 8, "new_state": "DEGRADED", "old_state": "RUNNING", "reason": "CAMERA_TIMEOUT"}
+{"error": "camera timeout at frame 8", "event": "camera_error", "frame_id": 8}
+{"event": "state_transition", "frame_id": 9, "new_state": "RECOVERING", "old_state": "DEGRADED", "reason": "HEALTHY_FRAME_RECEIVED"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 9, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.159, "state": "RECOVERING"}
+{"event": "state_transition", "frame_id": 10, "new_state": "RUNNING", "old_state": "RECOVERING", "reason": "RECOVERY_CONFIRMED"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 10, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.151, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 11, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.134, "state": "RUNNING"}
+{"event": "state_transition", "frame_id": 12, "new_state": "DEGRADED", "old_state": "RUNNING", "reason": "LOW_LIGHT"}
+{"brightness": 19.61, "code": "LOW_LIGHT", "event": "frame_rejected", "frame_id": 12, "healthy": false}
+{"event": "state_transition", "frame_id": 13, "new_state": "RECOVERING", "old_state": "DEGRADED", "reason": "HEALTHY_FRAME_RECEIVED"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 13, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.15, "state": "RECOVERING"}
+{"event": "state_transition", "frame_id": 14, "new_state": "RUNNING", "old_state": "RECOVERING", "reason": "RECOVERY_CONFIRMED"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 14, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.174, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 15, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.136, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 16, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.212, "state": "RUNNING"}
+{"attempt": 1, "error": "simulated PLC acknowledgement timeout", "event": "plc_attempt_failed", "frame_id": 17}
+{"attempt": 2, "event": "plc_retry", "frame_id": 17}
+{"acknowledged": true, "attempt": 2, "command": "REJECT_PART", "correlation_id": "reject-frame-17", "event": "plc_command", "frame_id": 17}
+{"detection": {"bbox_xyxy": [65, 45, 99, 69], "confidence": 0.973, "label": "visual_defect", "pixel_count": 875}, "event": "inference", "frame_id": 17, "health": {"brightness": 104.63, "code": "OK", "healthy": true}, "latency_ms": 0.263, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": [65, 45, 99, 69], "confidence": 0.973, "label": "visual_defect", "pixel_count": 875}, "event": "inference", "frame_id": 18, "health": {"brightness": 104.63, "code": "OK", "healthy": true}, "latency_ms": 0.262, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": [65, 45, 99, 69], "confidence": 0.973, "label": "visual_defect", "pixel_count": 875}, "event": "inference", "frame_id": 19, "health": {"brightness": 104.63, "code": "OK", "healthy": true}, "latency_ms": 0.176, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": [65, 45, 99, 69], "confidence": 0.973, "label": "visual_defect", "pixel_count": 875}, "event": "inference", "frame_id": 20, "health": {"brightness": 104.63, "code": "OK", "healthy": true}, "latency_ms": 0.238, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 21, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.152, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 22, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.137, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 23, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.135, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 24, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.302, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 25, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.173, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 26, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.14, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 27, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.297, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 28, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.194, "state": "RUNNING"}
+{"detection": {"bbox_xyxy": null, "confidence": 1.0, "label": "normal", "pixel_count": 0}, "event": "inference", "frame_id": 29, "health": {"brightness": 105.09, "code": "OK", "healthy": true}, "latency_ms": 0.143, "state": "RUNNING"}
+{"event": "state_transition", "frame_id": 30, "new_state": "STOPPED", "old_state": "RUNNING", "reason": "DEMO_COMPLETE"}

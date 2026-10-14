@@ -1,0 +1,22 @@
+{
+  "camera_timeouts": 1,
+  "defect_frames": 4,
+  "elapsed_s": 0.008743,
+  "final_state": "STOPPED",
+  "frames_processed": 28,
+  "frames_requested": 30,
+  "low_light_frames": 1,
+  "mode": "simulation_only",
+  "plc_attempt_failures": 1,
+  "plc_commands": [
+    {
+      "attempt": 2,
+      "command": "REJECT_PART",
+      "correlation_id": "reject-frame-17"
+    }
+  ],
+  "plc_fault_latched": false,
+  "plc_retries": 1,
+  "reject_commands": 1,
+  "simulation_loop_fps": 3431.33
+}

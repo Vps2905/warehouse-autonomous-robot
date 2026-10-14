@@ -1,5 +1,5 @@
 from launch import LaunchDescription
-from launch.actions import IncludeLaunchDescription
+from launch.actions import IncludeLaunchDescription, DeclareLaunchArgument
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
@@ -12,7 +12,7 @@ def generate_launch_description():
     pkg_nav2 = get_package_share_directory('nav2_bringup')
 
     params_file = os.path.join(pkg_gazebo, 'config', 'nav2_params.yaml')
-    map_file = '/home/psvij/delivery_robot_ws/office_map.yaml'
+    map_file = LaunchConfiguration('map')
 
     sim_launch = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
@@ -32,6 +32,8 @@ def generate_launch_description():
     )
 
     return LaunchDescription([
+        DeclareLaunchArgument('map', description='Absolute path to a map saved with nav2_map_server'),
         sim_launch,
         nav2_launch
     ])
+

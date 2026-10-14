@@ -1,0 +1,7 @@
+brightness_min: 35.0
+red_threshold: 180
+red_dominance_margin: 60
+minimum_defect_pixels: 80
+recovery_good_frames: 2
+plc_retry_count: 2
+

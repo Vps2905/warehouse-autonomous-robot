@@ -36,3 +36,4 @@ def generate_launch_description():
         sim_launch,
         slam_toolbox,
     ])
+

@@ -17,8 +17,8 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='psvij',
-    maintainer_email='you@example.com',
+    maintainer='Vijay P S',
+    maintainer_email='psvijay618@gmail.com',
     description='URDF/Xacro description package for warehouse robot',
     license='Apache-2.0',
     tests_require=['pytest'],
@@ -26,3 +26,4 @@ setup(
         'console_scripts': [],
     },
 )
+
